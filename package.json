@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "vite build src --outDir build --base ./ && node publish.mjs",
+    "build": "vite build src --outDir ../build --base ./ && node publish.mjs",
     "test": "node --test lessons.test.mjs",
     "test:live": "node live.mjs"
   },

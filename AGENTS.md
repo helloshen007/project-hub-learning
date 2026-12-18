@@ -26,3 +26,7 @@ This repository is public. Never commit personal databases, study logs, private 
 
 ## Non-goals
 No feature additions, redesign, private learning-record migration, or speculative restructuring unless explicitly requested.
+## Product and teaching requirements
+Keep one free, login-free static website with three independent routes. Preserve AI V3.2, CT107D measurement and counting labs, and EdgeGuard V2.0 stages 0–5 and RQ1–RQ4. Keep local-only reading progress, direct course links, keyboard and mobile navigation, folded solutions and manual assessment copying. Do not introduce accounts, hosted tutors or management services.
+Teach in Chinese for first-year electronics students. Derive lessons from independent assessments. Explain prerequisites and terminology before use, show worked examples, assumptions and failure cases. Verify calculations and code. Select a free, precise reading with scope and time or provide self-contained instruction. Never reveal the complete independent project solution. Keep hardware, model and research evidence distinct from browser tests.
+Pages must use workflow deployment. Vite resolves outDir relative to src. Validate the actual served content and all lessons after deployment. Preserve the public path and never add another publishing repository.
